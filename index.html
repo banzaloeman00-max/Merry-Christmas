@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #071c16;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 5;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.lights {
+    font-size: 25px;
+    letter-spacing: 12px;
+    padding: 20px 5px;
+    color: #ffd76a;
+    text-shadow: 0 0 15px gold;
+}
+
+.container {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.tag {
+    color: #e8c56a;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    color: #f5d78b;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px #c69b45;
+}
+
+.subtitle {
+    color: #e9e0d1;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.tree {
+    font-size: 85px;
+    margin: 15px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { filter: drop-shadow(0 0 5px gold); }
+    to { filter: drop-shadow(0 0 25px gold); }
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #c6a45b;
+    border-radius: 20px;
+    padding: 30px 25px;
+    max-width: 500px;
+    width: 100%;
+    margin: 20px auto;
+    box-shadow: 0 0 25px rgba(255,215,100,0.12);
+}
+
+.card h2 {
+    color: #f5d78b;
+    margin-bottom: 20px;
+}
+
+.message {
+    line-height: 1.9;
+    color: #eee8df;
+    font-size: 16px;
+}
+
+button {
+    background: #a51e32;
+    color: white;
+    border: 1px solid #f5d78b;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d02e46;
+    transform: scale(1.05);
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    color: #f5d78b;
+    line-height: 2;
+    animation: appear 1s;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    padding: 30px 10px;
+    color: #c9b98f;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="lights">
+    ✨ 🔴 ✨ 🟡 ✨ 🟢 ✨ 🔴 ✨
+</div>
+
+<div class="container">
+
+    <p class="tag">A SPECIAL CHRISTMAS SURPRISE</p>
+
+    <h1>Merry Christmas!</h1>
+
+    <p class="subtitle">
+        To the most special person in my life ❤️
+    </p>
+
+    <div class="tree">🎄</div>
+
+    <div class="card">
+
+        <h2>Dear My Love, 💌</h2>
+
+        <p class="message">
+            Merry Christmas, my love! ❤️
+            <br><br>
+            I just want to remind you how special
+            you are to me. Having you in my life
+            is one of the best gifts I could ever
+            receive.
+            <br><br>
+            Thank you for all the happiness,
+            memories, and moments we share.
+            I hope your Christmas is filled with
+            love, happiness, and beautiful memories.
+            <br><br>
+            No matter what happens, I hope we
+            continue making more memories together.
+            <br><br>
+            I love you! ❤️
+        </p>
+
+        <button onclick="showSurprise()">
+            Open Your Christmas Gift 🎁
+        </button>
+
+        <div id="surprise">
+            <h2>🎄 My Favorite Gift 🎄</h2>
+            You are my favorite part of this year.
+            <br>
+            Thank you for being you.
+            <br><br>
+            Always remember that you are loved. ❤️
+            <br><br>
+            <span style="font-size:35px;">💗✨🎁</span>
+        </div>
+
+    </div>
+
+    <p style="color:#e9d39a;">
+        Made with love, just for you ❤️
+    </p>
+
+</div>
+
+<footer>
+    © 2026 | A Little Christmas Surprise
+</footer>
+
+<script>
+
+// Falling snow
+for (let i = 0; i < 40; i++) {
+    let snow = document.createElement("div");
+
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration =
+        (Math.random() * 5 + 5) + "s";
+
+    snow.style.opacity = Math.random();
+    snow.style.fontSize =
+        (Math.random() * 12 + 10) + "px";
+
+    document.body.appendChild(snow);
+}
+
+// Christmas surprise button
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
